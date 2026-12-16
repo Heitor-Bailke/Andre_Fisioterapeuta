@@ -1,4 +1,10 @@
-import { afterNextRender, Component, inject } from "@angular/core";
+import {
+  afterNextRender,
+  Component,
+  HostListener,
+  inject,
+  signal,
+} from "@angular/core";
 import { DOCUMENT, ViewportScroller } from "@angular/common";
 import { RouterOutlet } from "@angular/router";
 import { HeaderComponent } from "./components/header";
@@ -19,10 +25,28 @@ import { whatsappUrl } from "./core/site.config";
       rel="noopener noreferrer"
       aria-label="Converse comigo pelo WhatsApp (abre em nova aba)"
       ><app-icon name="whatsapp" /><span>Converse comigo</span></a
-    >`,
+    >
+    <button
+      type="button"
+      class="back-to-top"
+      [class.is-visible]="showTop()"
+      [attr.tabindex]="showTop() ? null : -1"
+      [attr.aria-hidden]="showTop() ? null : true"
+      aria-label="Voltar ao topo"
+      (click)="toTop()"
+    >
+      <app-icon name="arrow" />
+    </button>`,
 })
 export class AppComponent {
   contactUrl = whatsappUrl();
+  showTop = signal(false);
+  @HostListener("window:scroll") onScroll() {
+    this.showTop.set(window.scrollY > 500);
+  }
+  toTop() {
+    window.scrollTo({ top: 0 });
+  }
   constructor() {
     const document = inject(DOCUMENT);
     const scroller = inject(ViewportScroller);

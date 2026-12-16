@@ -1,32 +1,42 @@
 <section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="container hero-grid">
     <div class="hero-copy">
-      <div class="eyebrow hero-eyebrow">
-        <span class="status-dot"></span> CUIDADO QUE VAI ATÉ VOCÊ
-      </div>
+      <span class="hero-badge"
+        ><span class="status-dot"></span> Atendimento em clínica e em
+        domicílio</span
+      >
       <h1 id="hero-title">
-        Movimento, cuidado<br class="desktop-break" /><em
-          >e qualidade de vida.</em
+        Movimento, cuidado<br class="desktop-break" />
+        <em>e qualidade de vida.</em
         ><span>Fisioterapia em Colatina e região.</span>
       </h1>
       <p class="hero-description">
         Sou André, fisioterapeuta. Na clínica ou na sua casa, com a fisioterapia
-        e o Pilates, ajudo você a
-        se movimentar com mais autonomia, respeitando seu ritmo e seus
-        objetivos.
+        e o Pilates, ajudo você a se movimentar com mais autonomia, respeitando
+        seu ritmo e seus objetivos.
       </p>
       <div class="hero-actions">
-        <app-contact-button /><a class="secondary-link" href="#servicos"
+        <app-contact-button variant="light" /><a
+          class="button button-outline"
+          href="#servicos"
           >Conhecer os serviços <app-icon name="arrow"
         /></a>
       </div>
-      <div class="hero-assurance">
-        <span><app-icon name="shield" /> CREFITO 421269-F</span><i></i
-        ><span><app-icon name="home" /> Em clínicas e em domicílio</span>
-      </div>
+      <ul class="hero-proof">
+        <li>
+          <strong>Pós-graduado</strong><span>em Ortopedia Esportiva</span>
+        </li>
+        <li>
+          <strong>Clínica e casa</strong><span>atendimento flexível</span>
+        </li>
+        <li>
+          <strong>Todas as idades</strong><span>de crianças a atletas</span>
+        </li>
+      </ul>
     </div>
     <div class="hero-visual">
-      <div class="photo-outline" aria-hidden="true"></div>
+      <div class="hero-arch" aria-hidden="true"></div>
       <div class="hero-photo">
         <img
           src="media/andre-hero.webp"
@@ -35,53 +45,80 @@
           alt="André Nunes Ladislau, fisioterapeuta, sorrindo e usando jaleco"
           fetchpriority="high"
         />
-        <div class="photo-caption">
-          <span>André Nunes Ladislau</span
-          ><small>FISIOTERAPEUTA · CREFITO 421269-F</small>
-        </div>
       </div>
-      <div class="hero-side-note" aria-hidden="true">MOVIMENTO É VIDA</div>
-      <span class="hero-spark" aria-hidden="true">✳</span>
-    </div>
-  </div>
-  <div class="hero-bottom">
-    <div class="container">
-      <span>Um cuidado que respeita quem você é.</span
-      ><a href="#sobre">Minha trajetória <span aria-hidden="true">↓</span></a>
+      <div class="float-card float-registration">
+        <span class="float-icon"><app-icon name="shield" /></span>
+        <span
+          ><strong>CREFITO 421269-F</strong
+          ><small>Registro profissional</small></span
+        >
+      </div>
+      <div class="float-card float-sport">
+        <span class="float-icon"><app-icon name="award" /></span>
+        <span
+          ><strong>Ortopedia Esportiva</strong
+          ><small>Pós-graduação</small></span
+        >
+      </div>
     </div>
   </div>
 </section>
 
-<div class="values-strip">
+<div class="trust-bar">
   <div class="container">
-    <span><app-icon name="person" /> Atendimento individualizado</span
-    ><span><app-icon name="home" /> Conforto do seu lar</span
-    ><span><app-icon name="spark" /> Fisioterapia e Pilates</span
-    ><span><app-icon name="heart" /> Para diferentes fases da vida</span>
+    <ul class="trust-card">
+      <li>
+        <span class="trust-icon"><app-icon name="person" /></span
+        ><span><strong>Individualizado</strong>Plano feito para você</span>
+      </li>
+      <li>
+        <span class="trust-icon"><app-icon name="home" /></span
+        ><span><strong>No seu lar</strong>Conforto e praticidade</span>
+      </li>
+      <li>
+        <span class="trust-icon"><app-icon name="spark" /></span
+        ><span><strong>Fisioterapia e Pilates</strong>Cuidado integrado</span>
+      </li>
+      <li>
+        <span class="trust-icon"><app-icon name="pin" /></span
+        ><span><strong>Colatina e região</strong>Espírito Santo</span>
+      </li>
+    </ul>
   </div>
 </div>
 
 <section class="section about" id="sobre" aria-labelledby="about-title">
-  <div class="container about-grid" appReveal>
-    <div class="about-visual">
+  <div class="container about-grid">
+    <div class="about-visual" appReveal="left">
       <img
+        class="about-main"
         src="media/andre-atendimento.webp"
         width="591"
         height="760"
         alt="André durante um atendimento fisioterapêutico"
         loading="lazy"
       />
-      <div class="about-note">
-        <span class="little-line"></span>
-        <p>Por trás de cada movimento,<br />uma pessoa. Uma história.</p>
+      <figure class="about-inset">
+        <img
+          src="media/gallery/figueirense.webp"
+          width="1000"
+          height="750"
+          alt="André com a equipe do Figueirense Futebol Clube"
+          loading="lazy"
+        />
+        <figcaption>Vivência no Figueirense FC</figcaption>
+      </figure>
+      <div class="about-quote">
+        <span class="quote-glyph" aria-hidden="true">“</span>
+        <p>Por trás de cada movimento, uma pessoa. Uma história.</p>
       </div>
-      <span class="image-label">UM OLHAR ATENTO PARA CADA PESSOA</span>
     </div>
-    <div class="about-copy">
+    <div class="about-copy" appReveal="right">
+      <span class="eyebrow">Sobre mim</span>
       <h2 id="about-title">
         Minha experiência,<br /><em>a serviço da sua recuperação.</em>
       </h2>
-      <p>
+      <p class="lead">
         Sou <strong>André Nunes Ladislau</strong>, fisioterapeuta registrado no
         <strong>CREFITO 421269-F</strong>, pós-graduado em
         <strong>Ortopedia Esportiva</strong>, com formação complementar em
@@ -93,30 +130,27 @@
         atendimento responsável, próximo e individualizado.
       </p>
       <p>
-        Atuo com
-        <strong
-          >ortopedia, fisioterapia esportiva, reabilitação funcional e
-          Pilates</strong
-        >. Planejo cada sessão a partir das suas necessidades e do que você
-        deseja retomar no dia a dia.
+        Atuo com ortopedia, fisioterapia esportiva, reabilitação funcional e
+        Pilates. Também vivenciei a rotina do
+        <strong>Figueirense Futebol Clube</strong>, acompanhando as categorias
+        de base e a equipe profissional. Hoje atendo em clínicas, ministro aulas
+        de Pilates e ofereço <strong>fisioterapia domiciliar</strong>.
       </p>
-      <p>
-        Também vivenciei a rotina do <strong>Figueirense Futebol Clube</strong>,
-        acompanhando o trabalho das categorias de base e da equipe profissional
-        — uma experiência que ampliou minha prática na reabilitação de atletas.
-      </p>
-      <p>
-        Atualmente, realizo atendimentos em clínicas, ministro aulas de Pilates
-        e ofereço <strong>fisioterapia domiciliar</strong>.
-      </p>
-      <div class="credentials">
-        <span
-          ><app-icon name="shield" /> Pós-graduação em Ortopedia Esportiva</span
-        >
-        <span><app-icon name="spark" /> Pilates</span>
-        <span><app-icon name="movement" /> Fisioterapia no Futebol</span>
-      </div>
-      <app-contact-button label="Converse comigo" variant="text" />
+      <ul class="credentials">
+        <li>
+          <span><app-icon name="award" /></span>
+          <div><strong>Pós-graduação</strong>Ortopedia Esportiva</div>
+        </li>
+        <li>
+          <span><app-icon name="spark" /></span>
+          <div><strong>Formação</strong>Pilates</div>
+        </li>
+        <li>
+          <span><app-icon name="movement" /></span>
+          <div><strong>Formação</strong>Fisioterapia no Futebol</div>
+        </li>
+      </ul>
+      <app-contact-button label="Converse comigo" />
     </div>
   </div>
 </section>
@@ -126,30 +160,38 @@
   id="servicos"
   aria-labelledby="services-title"
 >
-  <div class="container" appReveal>
-    <div class="section-heading">
-      <div>
-        <span class="eyebrow">COMO POSSO AJUDAR</span>
-        <h2 id="services-title">
-          Encontre o apoio<br /><em>para seus objetivos.</em>
-        </h2>
-      </div>
+  <div class="container">
+    <div class="center-heading" appReveal>
+      <span class="eyebrow">Serviços</span>
+      <h2 id="services-title">
+        Encontre o apoio <em>para seus objetivos.</em>
+      </h2>
       <p>Conheça minhas áreas de atuação e como posso ajudar na sua rotina.</p>
     </div>
     <div class="service-grid">
       @for (service of services; track service.title; let i = $index) {
-      <article class="service-card">
-        <div class="service-top">
-          <span class="icon-box"><app-icon [name]="service.icon" /></span
-          ><span class="card-number">0{{ i + 1 }}</span>
+      <article class="service-card" appReveal [revealDelay]="i % 4">
+        <div class="service-media">
+          <img
+            [src]="service.image"
+            [alt]="service.imageAlt"
+            [style.object-position]="service.imagePosition"
+            width="480"
+            height="320"
+            loading="lazy"
+          />
+          <span class="card-number">0{{ i + 1 }}</span>
         </div>
-        <h3>{{ service.title }}</h3>
-        <p>{{ service.description }}</p>
-        <app-contact-button
-          label="Quero saber mais"
-          variant="text"
-          [subject]="service.subject"
-        />
+        <div class="service-body">
+          <span class="icon-box"><app-icon [name]="service.icon" /></span>
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.description }}</p>
+          <app-contact-button
+            label="Quero saber mais"
+            variant="text"
+            [subject]="service.subject"
+          />
+        </div>
       </article>
       }
     </div>
@@ -159,11 +201,11 @@
 <app-gallery />
 
 <section class="section audience" aria-labelledby="audience-title">
-  <div class="container" appReveal>
-    <div class="center-heading">
-      <span class="eyebrow">PARA QUEM É</span>
+  <div class="container">
+    <div class="center-heading" appReveal>
+      <span class="eyebrow">Para quem é</span>
       <h2 id="audience-title">
-        O movimento faz parte<br /><em>de todas as idades.</em>
+        O movimento faz parte <em>de todas as idades.</em>
       </h2>
       <p>
         Atendo crianças, adultos, idosos e atletas, adaptando a abordagem a cada
@@ -171,13 +213,11 @@
       </p>
     </div>
     <div class="audience-grid">
-      @for (audience of audiences; track audience.title) {
-      <article>
+      @for (audience of audiences; track audience.title; let i = $index) {
+      <article appReveal [revealDelay]="i">
         <span class="audience-number">{{ audience.number }}</span>
-        <div>
-          <h3>{{ audience.title }}</h3>
-          <p>{{ audience.description }}</p>
-        </div>
+        <h3>{{ audience.title }}</h3>
+        <p>{{ audience.description }}</p>
       </article>
       }
     </div>
@@ -185,11 +225,11 @@
 </section>
 
 <section class="home-care" id="atendimento" aria-labelledby="home-care-title">
-  <div class="container home-care-grid" appReveal>
-    <div class="home-care-copy">
-      <span class="eyebrow">ATENDIMENTO EM COLATINA E REGIÃO</span>
+  <div class="container home-care-grid">
+    <div class="home-care-copy" appReveal="left">
+      <span class="eyebrow">Atendimento em Colatina e região</span>
       <h2 id="home-care-title">
-        Fisioterapia onde<br />você se sente<br /><em>mais confortável.</em>
+        Fisioterapia onde você<br />se sente <em>mais confortável.</em>
       </h2>
       <p>
         Ofereço fisioterapia domiciliar em Colatina e região, no Espírito Santo.
@@ -211,20 +251,23 @@
         label="Agendar atendimento domiciliar"
         variant="light"
       /><small class="region-note"
-        >Consulte pelo WhatsApp a disponibilidade para seu bairro ou município.</small
+        >Consulte pelo WhatsApp a disponibilidade para seu bairro ou
+        município.</small
       >
     </div>
-    <div class="home-care-art">
-      <div class="arch-art">
-        <app-icon name="home" /><span
-          >O seu espaço.<br />O seu ritmo.<br /><em>O seu cuidado.</em></span
-        >
-        <div class="art-circle circle-one"></div>
-        <div class="art-circle circle-two"></div>
+    <div class="home-care-art" appReveal="scale">
+      <div class="home-care-photo">
+        <img
+          src="media/gallery/acompanhamento.webp"
+          width="478"
+          height="850"
+          alt="André acompanhando uma paciente idosa com andador em casa"
+          loading="lazy"
+        />
       </div>
       <div class="home-care-seal">
         <app-icon name="heart" /><span
-          >Mais proximidade.<br />Mais acolhimento.</span
+          >O seu espaço. O seu ritmo.<br /><em>O seu cuidado.</em></span
         >
       </div>
     </div>
@@ -232,50 +275,25 @@
 </section>
 
 <section class="section pilates" id="pilates" aria-labelledby="pilates-title">
-  <div class="container pilates-grid" appReveal>
-    <div
-      class="pilates-art"
-      role="img"
-      aria-label="Ilustração de uma pessoa realizando um exercício de mobilidade sobre um tapete"
-    >
-      <span class="eyebrow">CORPO, MOVIMENTO E EQUILÍBRIO</span
-      ><svg viewBox="0 0 520 400" fill="none" aria-hidden="true">
-        <circle cx="268" cy="195" r="151" fill="#e7e8df" />
-        <circle cx="268" cy="195" r="117" stroke="#c4cbc0" />
-        <path d="M63 326h396l-24 16H83Z" fill="#3e5969" />
-        <path
-          d="M128 307c25-25 61-39 102-60l57-85c10-16 22-15 35-7l44 30 53-63"
-          stroke="#3e5969"
-          stroke-width="19"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-        <path
-          d="m231 247 68 2 50 58M285 166l-27 64-46 78"
-          stroke="#a98849"
-          stroke-width="17"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-        <circle cx="307" cy="122" r="21" stroke="#3e5969" stroke-width="8" />
-        <path
-          d="M101 362h319M408 85v26m-13-13h26"
-          stroke="#a98849"
-          stroke-width="2"
-          stroke-linecap="round"
-        />
-      </svg>
-      <div class="pilates-art-caption">
-        <span>Respire. Mova-se. Reconecte-se.</span
-        ><span aria-hidden="true">↗</span>
+  <div class="container pilates-grid">
+    <div class="pilates-visual" appReveal="left">
+      <img
+        src="media/gallery/grupo.webp"
+        width="478"
+        height="850"
+        alt="Alunas realizando exercícios de Pilates com bolas"
+        loading="lazy"
+      />
+      <div class="pilates-caption">
+        <span>Respire. Mova-se.<br /><em>Reconecte-se.</em></span>
       </div>
     </div>
-    <div>
-      <span class="eyebrow">PILATES</span>
+    <div appReveal="right">
+      <span class="eyebrow">Pilates</span>
       <h2 id="pilates-title">
-        Consciência corporal<br /><em>que faz a diferença.</em>
+        Consciência corporal <em>que faz a diferença.</em>
       </h2>
-      <p>
+      <p class="lead">
         Nas minhas aulas de Pilates, trabalho mobilidade, fortalecimento e
         controle corporal com exercícios adaptados a você.
       </p>
@@ -290,53 +308,49 @@
       <app-contact-button
         label="Quero conhecer o atendimento"
         subject="pilates"
-        variant="text"
       />
     </div>
   </div>
 </section>
 
 <section class="section how-it-works" aria-labelledby="steps-title">
-  <div class="container" appReveal>
-    <div class="center-heading">
-      <span class="eyebrow">COMO COMEÇAR</span>
+  <div class="container">
+    <div class="center-heading" appReveal>
+      <span class="eyebrow">Como começar</span>
       <h2 id="steps-title">
-        Seu primeiro passo<br /><em>começa com uma conversa.</em>
+        Seu primeiro passo <em>começa com uma conversa.</em>
       </h2>
     </div>
-    <div class="steps-grid">
+    <ol class="steps-grid">
       @for (step of steps; track step.title; let i = $index) {
-      <article>
+      <li appReveal [revealDelay]="i">
         <span class="step-number">0{{ i + 1 }}</span>
         <h3>{{ step.title }}</h3>
         <p>{{ step.description }}</p>
-      </article>
+      </li>
       }
-    </div>
-    <div class="center-action">
-      <app-contact-button label="Solicitar atendimento" />
+    </ol>
+    <div class="center-action" appReveal>
+      <app-contact-button label="Solicitar atendimento" variant="light" />
     </div>
   </div>
 </section>
 
 <section class="section benefits" aria-labelledby="benefits-title">
-  <div class="container" appReveal>
-    <div class="section-heading">
-      <div>
-        <span class="eyebrow">MEU JEITO DE TRABALHAR</span>
-        <h2 id="benefits-title">
-          Escuta e atenção<br /><em>ao longo do caminho.</em>
-        </h2>
-      </div>
+  <div class="container">
+    <div class="center-heading" appReveal>
+      <span class="eyebrow">Meu jeito de trabalhar</span>
+      <h2 id="benefits-title">
+        Escuta e atenção <em>ao longo do caminho.</em>
+      </h2>
       <p>
-        Do primeiro contato ao acompanhamento,<br class="desktop-break" />
-        sua experiência também importa.
+        Do primeiro contato ao acompanhamento, sua experiência também importa.
       </p>
     </div>
     <div class="benefits-grid">
-      @for (benefit of benefits; track benefit.title) {
-      <article>
-        <app-icon [name]="benefit.icon" />
+      @for (benefit of benefits; track benefit.title; let i = $index) {
+      <article appReveal [revealDelay]="i">
+        <span class="benefit-icon"><app-icon [name]="benefit.icon" /></span>
         <h3>{{ benefit.title }}</h3>
         <p>{{ benefit.description }}</p>
       </article>
@@ -348,9 +362,9 @@
 <section class="section testimonials" aria-labelledby="testimonials-title">
   <div class="container" appReveal>
     <div class="center-heading">
-      <span class="eyebrow">DEPOIMENTOS</span>
+      <span class="eyebrow">Depoimentos</span>
       <h2 id="testimonials-title">
-        Cada pessoa tem<br /><em>uma história para contar.</em>
+        Cada pessoa tem <em>uma história para contar.</em>
       </h2>
     </div>
     <div class="testimonial-grid">
@@ -358,23 +372,26 @@
       <figure class="testimonial-card">
         <blockquote>{{ testimonial.text }}</blockquote>
         <figcaption>
-          @if (testimonial.photo) {<img
+          @if (testimonial.photo) {
+          <img
             [src]="testimonial.photo"
             width="48"
             height="48"
             loading="lazy"
             alt=""
-          />}{{ testimonial.firstName }}@if (testimonial.rating !== undefined)
-          {<span [attr.aria-label]="testimonial.rating + ' de 5 estrelas'"
+          />
+          } {{ testimonial.firstName }} @if (testimonial.rating !== undefined) {
+          <span [attr.aria-label]="testimonial.rating + ' de 5 estrelas'"
             >{{ testimonial.rating }}/5</span
-          >}
+          >
+          }
         </figcaption>
       </figure>
       } @empty {
       <div class="testimonial-placeholder">
         <span class="quote-mark" aria-hidden="true">“</span>
-        <p>Espaço reservado para<br />depoimento de paciente.</p>
-        <span class="placeholder-label">DEPOIMENTOS EM BREVE</span>
+        <p>Espaço reservado para depoimento de paciente.</p>
+        <span class="placeholder-label">Depoimentos em breve</span>
       </div>
       }
     </div>
@@ -382,21 +399,30 @@
 </section>
 
 <section class="section faq" id="faq" aria-labelledby="faq-title">
-  <div class="container faq-grid" appReveal>
-    <div>
-      <span class="eyebrow">VAMOS TIRAR SUAS DÚVIDAS?</span>
-      <h2 id="faq-title">Respostas para<br /><em>suas dúvidas.</em></h2>
+  <div class="container faq-grid">
+    <div class="faq-intro" appReveal="left">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 id="faq-title">Respostas para <em>suas dúvidas.</em></h2>
       <p>
         Reuni algumas respostas para ajudar você a conhecer melhor o
         atendimento.
       </p>
-      <span class="faq-contact-label">Ficou com outra dúvida?</span
-      ><app-contact-button label="Converse comigo" variant="text" />
+      <div class="faq-help">
+        <span class="faq-help-icon"><app-icon name="whatsapp" /></span>
+        <div>
+          <strong>Ficou com outra dúvida?</strong>
+          <app-contact-button label="Converse comigo" variant="text" />
+        </div>
+      </div>
     </div>
-    <div class="faq-list">
-      @for (faq of faqs; track faq.question) {
+    <div class="faq-list" appReveal="right">
+      @for (faq of faqs; track faq.question; let i = $index) {
       <details name="faq">
-        <summary>{{ faq.question }}<app-icon name="plus" /></summary>
+        <summary>
+          <span class="faq-number">0{{ i + 1 }}</span
+          ><span class="faq-question">{{ faq.question }}</span
+          ><span class="faq-toggle"><app-icon name="plus" /></span>
+        </summary>
         <p>{{ faq.answer }}</p>
       </details>
       }
@@ -405,20 +431,43 @@
 </section>
 
 <section class="final-cta" id="contato" aria-labelledby="contact-title">
-  <div class="container" appReveal>
-    <span class="eyebrow">VAMOS DAR O PRÓXIMO PASSO?</span>
-    <h2 id="contact-title">
-      Vamos encontrar juntos<br /><em>o seu próximo passo?</em>
-    </h2>
-    <p>
-      Me conte o que você precisa.<br />Estou à disposição para conversar e
-      orientar sobre o agendamento.
-    </p>
-    <app-contact-button label="Agendar pelo WhatsApp" variant="light" /><span
-      class="final-credential"
-      >André Nunes Ladislau · Fisioterapeuta · CREFITO 421269-F</span
-    >
+  <div class="container contact-grid">
+    <div class="contact-panel" appReveal="left">
+      <span class="eyebrow">Contato</span>
+      <h2 id="contact-title">
+        Vamos encontrar juntos <em>o seu próximo passo?</em>
+      </h2>
+      <p>
+        Me conte o que você precisa. Estou à disposição para conversar e
+        orientar sobre o agendamento.
+      </p>
+      <app-contact-button label="Agendar pelo WhatsApp" variant="light" />
+      <span class="final-credential"
+        >André Nunes Ladislau · Fisioterapeuta · CREFITO 421269-F</span
+      >
+    </div>
+    <ul class="contact-cards" appReveal="right">
+      <li>
+        <a [href]="contactUrl" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon"><app-icon name="whatsapp" /></span>
+          <span
+            ><strong>WhatsApp</strong>(27) 99785-4696
+            <span class="visually-hidden">(abre em nova aba)</span></span
+          >
+        </a>
+      </li>
+      <li>
+        <span class="contact-icon"><app-icon name="pin" /></span>
+        <span><strong>Região</strong>Colatina e região — ES</span>
+      </li>
+      <li>
+        <span class="contact-icon"><app-icon name="home" /></span>
+        <span><strong>Atendimento</strong>Em clínicas e em domicílio</span>
+      </li>
+      <li>
+        <span class="contact-icon"><app-icon name="shield" /></span>
+        <span><strong>Registro</strong>CREFITO 421269-F</span>
+      </li>
+    </ul>
   </div>
-  <div class="cta-ring ring-one" aria-hidden="true"></div>
-  <div class="cta-ring ring-two" aria-hidden="true"></div>
 </section>
