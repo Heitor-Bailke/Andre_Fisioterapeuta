@@ -245,11 +245,11 @@ p {
 .button-light {
   background: var(--gold-light);
   color: var(--navy);
-  box-shadow: 0 10px 30px #edce8b33;
+  box-shadow: 0 8px 20px #0b161c26;
 }
 .button-light:hover {
   background: #f6dca8;
-  box-shadow: 0 16px 36px #edce8b4d;
+  box-shadow: 0 12px 26px #0b161c33;
 }
 .button-outline {
   background: transparent;
