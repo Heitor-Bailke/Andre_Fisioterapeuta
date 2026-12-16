@@ -11,6 +11,7 @@ import {
   steps,
   testimonials,
 } from "../../core/content";
+import { whatsappUrl } from "../../core/site.config";
 @Component({
   selector: "app-home",
   imports: [
@@ -29,4 +30,5 @@ export class HomeComponent {
   faqs = faqs;
   steps = steps;
   testimonials = testimonials;
+  contactUrl = whatsappUrl();
 }

@@ -14,7 +14,10 @@ export type IconName =
   | "spark"
   | "menu"
   | "close"
-  | "plus";
+  | "plus"
+  | "pin"
+  | "award"
+  | "users";
 const paths: Record<IconName, string> = {
   arrow: "M5 12h14m-5-5 5 5-5 5",
   play: "m8 5 11 7-11 7Z",
@@ -33,6 +36,10 @@ const paths: Record<IconName, string> = {
   menu: "M4 6h16M4 12h16M4 18h16",
   close: "m6 6 12 12M6 18 18 6",
   plus: "M12 5v14M5 12h14",
+  pin: "M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Zm0-8.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z",
+  award: "M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm-3.5-1.1L7 22l5-3 5 3-1.5-8.1",
+  users:
+    "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",
 };
 @Component({
   selector: "app-icon",

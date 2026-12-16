@@ -7,11 +7,10 @@ import {
 } from "@angular/core";
 import { RouterLink } from "@angular/router";
 import { ContactButtonComponent } from "../shared/contact-button";
-import { IconComponent } from "../shared/icon";
 @Component({
   selector: "app-header",
-  imports: [RouterLink, ContactButtonComponent, IconComponent],
-  template: ` <header class="site-header">
+  imports: [RouterLink, ContactButtonComponent],
+  template: ` <header class="site-header" [class.is-scrolled]="scrolled()">
     <div class="container header-inner">
       <a class="brand" routerLink="/" fragment="inicio" (click)="close()">
         <img src="media/andre-logo.webp" width="52" height="52" alt="" />
@@ -45,13 +44,16 @@ import { IconComponent } from "../shared/icon";
         [attr.aria-label]="menuOpen() ? 'Fechar menu' : 'Abrir menu'"
         (click)="menuOpen.set(!menuOpen())"
       >
-        <app-icon [name]="menuOpen() ? 'close' : 'menu'" />
+        <span class="menu-bars" aria-hidden="true"
+          ><span></span><span></span><span></span
+        ></span>
       </button>
     </div>
   </header>`,
 })
 export class HeaderComponent {
   menuOpen = signal(false);
+  scrolled = signal(false);
   @ViewChild("menuToggle") toggle?: ElementRef<HTMLButtonElement>;
   @ViewChild("navigation") navigation?: ElementRef<HTMLElement>;
   links = [
@@ -67,6 +69,9 @@ export class HeaderComponent {
   close(restoreFocus = false) {
     this.menuOpen.set(false);
     if (restoreFocus) this.toggle?.nativeElement.focus();
+  }
+  @HostListener("window:scroll") onScroll() {
+    this.scrolled.set(window.scrollY > 20);
   }
   @HostListener("document:keydown.escape") escape() {
     if (this.menuOpen()) this.close(true);

@@ -4,6 +4,9 @@ export interface Service {
   description: string;
   icon: IconName;
   subject: "physiotherapy" | "pilates";
+  image: string;
+  imageAlt: string;
+  imagePosition?: string;
 }
 export const services: Service[] = [
   {
@@ -12,6 +15,9 @@ export const services: Service[] = [
       "Levo a fisioterapia até você, com sessões planejadas para o espaço e os recursos disponíveis na sua casa.",
     icon: "home",
     subject: "physiotherapy",
+    image: "media/gallery/domiciliar.webp",
+    imageAlt: "André orientando uma paciente durante um atendimento em casa",
+    imagePosition: "center 30%",
   },
   {
     title: "Pilates",
@@ -19,6 +25,9 @@ export const services: Service[] = [
       "Oriento exercícios para desenvolver força, flexibilidade e consciência corporal.",
     icon: "spark",
     subject: "pilates",
+    image: "media/gallery/grupo.webp",
+    imageAlt: "Grupo realizando exercícios com bolas",
+    imagePosition: "center 40%",
   },
   {
     title: "Ortopedia e reabilitação funcional",
@@ -26,6 +35,9 @@ export const services: Service[] = [
       "Ajudo você a recuperar a mobilidade e a retomar as atividades do dia a dia.",
     icon: "movement",
     subject: "physiotherapy",
+    image: "media/andre-atendimento.webp",
+    imageAlt: "André realizando um atendimento de reabilitação",
+    imagePosition: "center 55%",
   },
   {
     title: "Fisioterapia esportiva",
@@ -33,6 +45,9 @@ export const services: Service[] = [
       "Trabalho a recuperação de lesões e a preparação para o retorno ao esporte com exercícios da sua modalidade.",
     icon: "person",
     subject: "physiotherapy",
+    image: "media/gallery/esporte.webp",
+    imageAlt: "Atendimento a um atleta durante uma partida",
+    imagePosition: "center 60%",
   },
 ];
 export const audiences = [
