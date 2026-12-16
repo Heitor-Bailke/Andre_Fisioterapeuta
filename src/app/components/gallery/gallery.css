@@ -156,7 +156,7 @@
 .feature-copy h3 {
   font-family: var(--serif);
   font-weight: 500;
-  font-size: clamp(36px, 3.5vw, 50px);
+  font-size: clamp(30px, 3vw, 42px);
   line-height: 1.1;
   margin-bottom: 24px;
 }
@@ -190,7 +190,7 @@
 }
 .viewer-heading h2 {
   font-family: var(--sans);
-  font-size: 22px;
+  font-size: 19px;
   letter-spacing: 0;
   line-height: 1.4;
 }
@@ -240,7 +240,7 @@
     padding-top: 44px;
   }
   .feature-copy h3 {
-    font-size: 38px;
+    font-size: 32px;
   }
   .viewer-content {
     padding: 16px;

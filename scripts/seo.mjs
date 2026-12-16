@@ -10,7 +10,7 @@ if (configuredUrl) {
 }
 const output = "dist/andre/browser";
 const fontPreloads = (await readdir(`${output}/media`))
-  .filter((file) => /^(dm-sans|cormorant-garamond).*\.woff2$/.test(file))
+  .filter((file) => /^(inter-latin-400-normal|playfair-display-latin-500-normal).*\.woff2$/.test(file))
   .map(
     (file) =>
       `<link rel="preload" href="media/${file}" as="font" type="font/woff2" crossorigin>`,
