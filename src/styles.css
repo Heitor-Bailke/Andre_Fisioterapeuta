@@ -1,17 +1,16 @@
-@import "@fontsource/dm-sans/latin-400.css";
-@import "@fontsource/dm-sans/latin-500.css";
-@import "@fontsource/dm-sans/latin-600.css";
-@import "@fontsource/cormorant-garamond/latin-500.css";
-@import "@fontsource/cormorant-garamond/latin-500-italic.css";
-@import "@fontsource/cormorant-garamond/latin-600.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/playfair-display/latin-500.css";
+@import "@fontsource/playfair-display/latin-500-italic.css";
 
 /* Keep heading line breaks stable while the local display font loads. */
 @font-face {
-  font-family: "Cormorant fallback";
+  font-family: "Playfair fallback";
   src: local("Georgia");
-  size-adjust: 79%;
-  ascent-override: 100%;
-  descent-override: 30%;
+  size-adjust: 104%;
+  ascent-override: 98%;
+  descent-override: 24%;
   line-gap-override: 0%;
 }
 
@@ -28,8 +27,8 @@
   --sand: #f1eee6;
   --muted: #55636a;
   --line: #e3e4de;
-  --serif: "Cormorant Garamond", "Cormorant fallback", serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --serif: "Playfair Display", "Playfair fallback", Georgia, serif;
+  --sans: "Inter", Arial, sans-serif;
   --radius: 12px;
   --text-body: 1.125rem;
   --text-ui: 1rem;
@@ -93,13 +92,13 @@ h2 {
   font-family: var(--serif);
   font-weight: 500;
   line-height: 1.07;
-  letter-spacing: -1.6px;
+  letter-spacing: -0.8px;
 }
 h1 {
-  font-size: clamp(46px, 5vw, 70px);
+  font-size: clamp(40px, 4.4vw, 60px);
 }
 h2 {
-  font-size: clamp(40px, 4vw, 58px);
+  font-size: clamp(32px, 3.3vw, 46px);
   line-height: 1.05;
 }
 h2 em {
@@ -368,7 +367,7 @@ main:focus {
 }
 .brand > span {
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 19px;
   line-height: 1.15;
   letter-spacing: -0.3px;
 }
@@ -511,7 +510,7 @@ main:focus {
   max-width: 320px;
   margin-top: 22px;
   font-family: var(--serif);
-  font-size: 26px;
+  font-size: 22px;
   line-height: 1.25;
   color: #fff;
 }
@@ -717,7 +716,7 @@ main {
   margin-bottom: 25px;
 }
 .privacy-page h2 {
-  font-size: 32px;
+  font-size: 28px;
   margin: 32px 0 16px;
 }
 .privacy-page app-contact-button {
@@ -740,7 +739,7 @@ main {
     gap: 15px;
   }
   .brand > span {
-    font-size: 20px;
+    font-size: 18px;
   }
   .header-contact {
     display: none;
@@ -847,7 +846,7 @@ main {
     padding: 64px 0;
   }
   .brand > span {
-    font-size: 20px;
+    font-size: 18px;
   }
   .brand small {
     font-size: var(--text-small);
@@ -867,7 +866,7 @@ main {
   }
   h1,
   h2 {
-    letter-spacing: -1px;
+    letter-spacing: -0.5px;
   }
   .button {
     font-size: var(--text-ui);
