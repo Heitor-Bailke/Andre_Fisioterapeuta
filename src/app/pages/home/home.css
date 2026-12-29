@@ -137,6 +137,9 @@
   max-width: 470px;
   margin-left: auto;
 }
+.hero-frame {
+  position: relative;
+}
 .hero-arch {
   position: absolute;
   inset: -18px -18px 18px 18px;
@@ -161,58 +164,38 @@
 .hero-visual:hover .hero-photo img {
   transform: scale(1.04);
 }
-.float-card {
-  position: absolute;
+.hero-registration {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
-  padding: 14px 18px 14px 14px;
-  border: 1px solid #ffffff2e;
-  border-radius: 16px;
-  background: #faf9f5eb;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  color: var(--ink);
-  box-shadow: 0 18px 40px #0b161c40;
+  margin-top: 24px;
   line-height: 1.35;
-  animation: float 6s ease-in-out infinite;
 }
-.float-card strong {
+.hero-registration strong {
   display: block;
+  color: #fff;
   font-size: 15px;
   font-weight: 600;
 }
-.float-card small {
+.hero-registration small {
   display: block;
-  color: var(--muted);
+  color: #b9c7cc;
   font-size: 13px;
 }
-.float-icon {
+.registration-icon {
   display: grid;
   place-items: center;
   width: 42px;
   height: 42px;
+  border: 1px solid #ffffff24;
   border-radius: 12px;
-  background: var(--navy);
+  background: #ffffff0d;
   color: var(--gold-light);
 }
-.float-icon app-icon {
+.registration-icon app-icon {
   width: 21px;
   height: 21px;
-}
-.float-registration {
-  left: -64px;
-  bottom: 90px;
-}
-.float-sport {
-  right: -36px;
-  top: 70px;
-  animation-delay: -3s;
-}
-@keyframes float {
-  50% {
-    translate: 0 -10px;
-  }
 }
 
 /* ───────────────────────── Trust bar ───────────────────────── */
@@ -1267,12 +1250,6 @@
   .hero-grid {
     gap: 40px;
   }
-  .float-registration {
-    left: -24px;
-  }
-  .float-sport {
-    right: -12px;
-  }
   .about-grid,
   .pilates-grid,
   .home-care-grid {
@@ -1335,12 +1312,6 @@
   .hero-photo {
     height: 500px;
   }
-  .float-registration {
-    left: -12px;
-  }
-  .float-sport {
-    right: -8px;
-  }
   .about-visual {
     max-width: 520px;
     width: 100%;
@@ -1386,24 +1357,6 @@
   }
   .hero-arch {
     inset: -12px -10px 12px 10px;
-  }
-  .float-card {
-    padding: 10px 14px 10px 10px;
-  }
-  .float-icon {
-    width: 36px;
-    height: 36px;
-  }
-  .float-card strong {
-    font-size: 14px;
-  }
-  .float-registration {
-    left: -6px;
-    bottom: 50px;
-  }
-  .float-sport {
-    right: -6px;
-    top: 40px;
   }
   .trust-card {
     grid-template-columns: 1fr;
